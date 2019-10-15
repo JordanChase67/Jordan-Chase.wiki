@@ -10,4 +10,4 @@ Steps for setup
 3. Press the WPS button on the router too.
 4. wait for 2 minutes if the light turns to solid green, that's mean your extender setup successfully.
 5. If this step doesn't work follow the web-based Setup.
-6. Using a computer you just need to open a web browser and type [extender.linksys.com](extenderlinksyssetup.com) or just click on here -> [Extender Linksys Setup](extenderlinksyssetup.com)
+6. Using a computer you just need to open a web browser and type [extender.linksys.com](http://www.extenderlinksyssetup.com) or just click on here -> [Extender Linksys Setup](http://www.extenderlinksyssetup.com)
